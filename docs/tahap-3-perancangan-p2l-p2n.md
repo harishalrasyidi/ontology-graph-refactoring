@@ -55,7 +55,7 @@ Alur kerjanya:
 
 ### Flowchart proses eksekusi
 
-!/docs/image.png
+![Flowchart](docs/images.png)
 
 Flowchart ini menggambarkan alur prototipe saat ini: peneliti menentukan transformasi melalui konfigurasi, sedangkan program bertugas mengeksekusinya. Pada mode preview, program hanya memeriksa dan mencatat target; perubahan graph dilakukan pada mode apply.
 
