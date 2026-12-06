@@ -1,0 +1,22 @@
+
+{
+  "neo4j": {
+    "database": "neo4j"
+  },
+  "apply": true,
+  "batch_size": 500,
+  "transformations": [
+    {
+      "method": "P2N",
+      "property_key": "ns0__accreditationScope",
+      "property_uri": "http://www.semanticweb.org/ami/ontologies/2024/0/OBC#accreditationScope",
+      "match_labels": [
+        "ns0__AccreditationOrganization"
+      ],
+      "node_label": "AccreditationScope",
+      "value_property": "value",
+      "relationship_type": "HAS_ACCREDITATION_SCOPE",
+      "relationship_direction": "OUTGOING"
+    }
+  ]
+}
