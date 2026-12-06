@@ -1,4 +1,4 @@
-# GitHub Draft — Tahap 1: Baseline Neosemantics
+# Tahap 1: Baseline Neosemantics
 
 ## 1. Tujuan dan ruang lingkup
 
