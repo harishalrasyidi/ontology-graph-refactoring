@@ -52,9 +52,10 @@ Sumber baseline adalah OBC-ONTO.ttl dalam format Turtle. File instance terpisah 
 
 ```
 CALL n10s.rdf.import.fetch(
-  "file:///E:/Polban/Semester%206/Bu%20Ade/penelitian/Penelitian%20OBC%20Onto/OBC-Onto_Aminah/OBC-ONTO/OBC-ONTO.ttl",
+  "file:////path/to/OBC-ONTO.ttl",
   "Turtle"
-);
+
+);****
 ```
 
 Pada percobaan awal, graph lama dibersihkan menggunakan:
