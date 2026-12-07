@@ -2,7 +2,7 @@
 
 ## Menyiapkan lingkungan (Windows PowerShell)
 
-Jalankan perintah berikut dari folder `transformasi`:
+Jalankan perintah berikut dari folder `source code`:
 
 ```powershell
 py -m venv .venv
@@ -19,10 +19,10 @@ langsung tanpa mengubah execution policy:
 .\.venv\Scripts\python.exe .\p2l_p2n_transformer.py
 ```
 
-Pastikan `.env` berisi `NEO4J_URI`, `NEO4J_USERNAME`, dan `NEO4J_PASSWORD`.
-Program membaca konfigurasi dari `transform_config.json` dan memulai dalam
-mode preview (`"apply": false`). Ubah `"apply"` menjadi `true` hanya jika siap
-menerapkan perubahan ke graph Neo4j.
+Program membaca konfigurasi dari `transform_config.json`.
+Periksa nilai `apply` sebelum menjalankan program:
+- `false`: Preview, tidak menerapkan perubahan ke graph.
+- `true`: Apply, menerapkan perubahan ke graph Neo4j.
 
 ## Menjalankan
 
