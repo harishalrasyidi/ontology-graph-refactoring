@@ -49,7 +49,6 @@ ontology-graph-refactoring/
     ├── requirements.txt
     └── transform_config.json
 ```
-```
 
 ## Research Dataset
 
