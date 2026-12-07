@@ -31,10 +31,22 @@ The goal is to investigate how ontology-aware and query-oriented graph refactori
 
 ## Repository Structure
 
-- `docs/` — Research documentation.
-- `src/` — Transformation implementation.
-- `config/` — Example transformation configurations.
-- `tests/` — Implementation tests.
+ontology-graph-refactoring/
+├── README.md
+├── docs/
+│   ├── image.png
+│   ├── tahap-1-baseline-n10s.md
+│   ├── tahap-2-analisis-mapping.md
+│   ├── tahap-3-perancangan-p2l-p2n.md
+│   └── detail teknis/
+│       ├── Tahap 1: Baseline Neosemantics.md
+│       ├── Tahap 2: Analisis Mapping Neosemantics.md
+│       └── Tahap 3: Perancangan Aturan P2L & P2N.md
+└── source code/
+    ├── README.md
+    ├── p2l_p2n_transformer.py
+    ├── requirements.txt
+    └── transform_config.json
 
 ## Research Dataset
 
