@@ -29,8 +29,9 @@ The goal is to investigate how ontology-aware and query-oriented graph refactori
 - RDF / OWL
 - Turtle (.ttl)
 
-## Repository Structure
+## Struktur Direktori Repository
 
+```text
 ontology-graph-refactoring/
 ├── README.md
 ├── docs/
@@ -47,6 +48,8 @@ ontology-graph-refactoring/
     ├── p2l_p2n_transformer.py
     ├── requirements.txt
     └── transform_config.json
+```
+```
 
 ## Research Dataset
 
